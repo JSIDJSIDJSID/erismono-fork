@@ -48,7 +48,7 @@
   id: MonoMAWCGearStatic
   recipes:
   - ClothingOuterHardsuitMAWCTermiteMAWC
-  - ClothingOuterHardsuitMAWCCarpenterMAWC
+  - ClothingOuterHardsuitMAWCHarvestmanMAWC
   - ClothingOuterHardsuitMAWCZeroMAWC
   - ClothingBeltHolsterMAWC
   - ClothingMaskVisorMAWC
@@ -65,7 +65,7 @@
 - type: latheRecipePack
   id: MonoMAWCGearDynamic
   recipes:
-  - ClothingOuterHardsuitMAWCWeaverMAWC
+  - ClothingOuterHardsuitMAWCPillbugMAWC
   - ClothingOuterHardsuitMAWCWidowmakerMAWC
   - ClothingMaskVisorMAWCAdvanced
   - ClothingMaskVisorMAWCNight

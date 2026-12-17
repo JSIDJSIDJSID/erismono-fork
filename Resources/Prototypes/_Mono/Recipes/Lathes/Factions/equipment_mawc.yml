@@ -83,13 +83,13 @@
 
 - type: latheRecipe
   parent: MonoHardsuitT2Recipe
-  id: ClothingOuterHardsuitMAWCCarpenterMAWC
-  result: ClothingOuterHardsuitMAWCCarpenter
+  id: ClothingOuterHardsuitMAWCHarvestmanMAWC
+  result: ClothingOuterHardsuitMAWCHarvestman
 
 - type: latheRecipe
   parent: MonoHardsuitT2RecipeMAWC
-  id: ClothingOuterHardsuitMAWCWeaverMAWC
-  result: ClothingOuterHardsuitMAWCWeaver
+  id: ClothingOuterHardsuitMAWCPillbugMAWC
+  result: ClothingOuterHardsuitMAWCPillbug
 
 - type: latheRecipe
   parent: MonoHardsuitT3RecipeMAWC

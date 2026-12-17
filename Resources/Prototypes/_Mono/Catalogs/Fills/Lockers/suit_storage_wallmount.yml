@@ -355,11 +355,11 @@
   id: SuitStorageWallmountMAWCTermite
 
 - type: entity
-  parent: [ SuitStorageWallmount, SuitStorageMAWCCarpenter ]
+  parent: [ SuitStorageWallmount, SuitStorageMAWCHarvestman ]
   id: SuitStorageWallmountMAWCCarpenter
 
 - type: entity
-  parent: [ SuitStorageWallmount, SuitStorageMAWCWeaver ]
+  parent: [ SuitStorageWallmount, SuitStorageMAWCPillbug ]
   id: SuitStorageWallmountMAWCWeaver
 
 - type: entity

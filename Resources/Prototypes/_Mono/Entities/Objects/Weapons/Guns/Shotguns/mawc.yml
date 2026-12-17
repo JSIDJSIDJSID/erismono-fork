@@ -1,5 +1,5 @@
 - type: entity
-  parent: [BaseWeaponMAWC, BaseGunWieldable]
+  parent: BaseWeaponMAWC
   id: WeaponShotgunMAWCIntruderBorg
   name: M-WC Type-6E "Tresspasser" shotgun
   suffix: MAWC, cyborg
@@ -35,6 +35,8 @@
   - type: HeldSpeedModifier
     walkModifier: 0.9
     sprintModifier: 0.85
+  - type: Wieldable #Instead of parenting from base_wieldable so the borg version doesnt have angle penalty, its force wield anyways
+    unwieldOnUse: false
 
 - type: entity
   parent: WeaponShotgunMAWCIntruderBorg

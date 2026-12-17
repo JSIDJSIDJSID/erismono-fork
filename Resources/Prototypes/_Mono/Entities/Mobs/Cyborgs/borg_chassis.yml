@@ -271,7 +271,7 @@
   id: BorgChassisSelectableMAWC
   parent: BaseBorgChassisMAWC
   name: MAWC Silicon
-  description: A purpose built silicon used by MAWC.
+  description: A mean, armored machine, fitted with dual gun pods and ports for hardlight blades. The manipulators on its front are constantly making grabby motions.
   components:
   - type: Sprite
     sprite: _Mono/Mobs/Silicon/MAWC/mawcchassis.rsi
@@ -298,6 +298,8 @@
   - type: BorgSwitchableType
     typeWhitelist:
     - mawcassault
+    - mawccqc
+    - mawcsiege
     - mawcsupport
     inherentRadioChannels:
     - Mawc
@@ -309,15 +311,16 @@
     - Supply
     - Traffic
 
+###Combat
 - type: entity
   id: MAWCBorgChassisAssault
   parent: BorgChassisSelectableMAWC
-  name: MAWC Assault Silicon
+  name: MAWC 'Rook' Silicon
   components:
   - type: BorgSwitchableType
     selectedBorgType: mawcassault
   - type: BorgSwitchableSubtype
-    borgSubtype: mawcassault_default
+    borgSubtype: mawcassault_assault
   - type: Damageable
     damageContainer: Silicon
     damageModifierSet: FactionBorgChassisAssault
@@ -327,6 +330,43 @@
     interactSuccessSound:
       path: /Audio/_Mono/Weapons/Guns/SmallArms/Recharge/rescopicsound-sci-fi-weapon-recharge-reload-compact-01-233839.ogg
 
+- type: entity
+  id: MAWCBorgChassisCQC
+  parent: BorgChassisSelectableMAWC
+  name: MAWC 'Knight' Silicon
+  components:
+  - type: BorgSwitchableType
+    selectedBorgType: mawccqc
+  - type: BorgSwitchableSubtype
+    borgSubtype: mawcassault_cqc
+  - type: Damageable
+    damageContainer: Silicon
+    damageModifierSet: FactionBorgChassisAssault
+  - type: InteractionPopup
+    interactSuccessString: petting-success-mawc-cyborg
+    interactFailureString: petting-failure-mawc-combat-cyborg
+    interactSuccessSound:
+      path: /Audio/_Mono/Weapons/Guns/SmallArms/Recharge/rescopicsound-sci-fi-weapon-recharge-reload-compact-01-233839.ogg
+
+- type: entity
+  id: MAWCBorgChassisSiege
+  parent: BorgChassisSelectableMAWC
+  name: MAWC 'Bishop' Silicon
+  components:
+  - type: BorgSwitchableType
+    selectedBorgType: mawcsiege
+  - type: BorgSwitchableSubtype
+    borgSubtype: mawcassault_siege
+  - type: Damageable
+    damageContainer: Silicon
+    damageModifierSet: FactionBorgChassisAssault
+  - type: InteractionPopup
+    interactSuccessString: petting-success-mawc-cyborg
+    interactFailureString: petting-failure-mawc-combat-cyborg
+    interactSuccessSound:
+      path: /Audio/_Mono/Weapons/Guns/SmallArms/Recharge/rescopicsound-sci-fi-weapon-recharge-reload-compact-01-233839.ogg
+
+###Support
 - type: entity
   id: MAWCBorgChassisSupport
   parent: BorgChassisSelectableMAWC

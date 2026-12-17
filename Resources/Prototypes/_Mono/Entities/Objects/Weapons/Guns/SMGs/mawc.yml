@@ -1,5 +1,5 @@
 - type: entity
-  parent: [BaseWeaponMAWC, BaseGunWieldable]
+  parent: BaseWeaponMAWC
   id: WeaponSubMachineGunMAWCFlankerBorg
   suffix: MAWC, cyborg
   name: M-WC Type-30M2 Flanker SMG
@@ -37,6 +37,8 @@
     maxHeat: 30
     heatDissipation: 2
     heatDissipationFactor: -0.875
+  - type: Wieldable #Instead of parenting from base_wieldable so the borg version doesnt have angle penalty, standard version was altered to have penalty
+    unwieldOnUse: false
 
 - type: entity
   parent: WeaponSubMachineGunMAWCFlankerBorg

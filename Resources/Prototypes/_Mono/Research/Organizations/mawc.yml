@@ -34,7 +34,7 @@
   tier: 2
   cost: 45000
   recipeUnlocks:
-  - ScrapBag
+  - ScrapBagOfHolding
   technologyPrerequisites:
   - UniversalMaterialResearchT2
   position: 3, -18
@@ -79,7 +79,7 @@
   tier: 2
   cost: 65000
   recipeUnlocks:
-  - ClothingOuterHardsuitMAWCWeaverMAWC
+  - ClothingOuterHardsuitMAWCPillbugMAWC
   - ClothingOuterHardsuitMAWCWidowmakerMAWC
   technologyPrerequisites:
   - UniversalMaterialResearchT2

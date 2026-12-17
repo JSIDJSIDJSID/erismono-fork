@@ -507,6 +507,7 @@
     icon: { sprite: Interface/Actions/actions_borg.rsi, state: surgery-module }
 
 #MAWC
+###Support
 - type: entity
   id: BorgModuleMAWCSupport
   parent: BorgModuleXenoborgBase
@@ -678,6 +679,7 @@
   - type: BorgModuleIcon
     icon: { sprite: _Mono/Interface/Action/actions_borg.rsi, state: MAWCmedical }
 
+###Universal
 - type: entity
   id: BorgModuleMAWCStandardAssaultMini
   parent: [ BorgModuleMAWCUniversal, BaseProviderBorgModule, BaseFactionGearOtherFactionT2 ]
@@ -704,6 +706,7 @@
         components:
         - Jetpack
 
+###Combat
 - type: entity
   id: BorgModuleMAWCStandardAssaultToolkit
   parent: [ BorgModuleMAWCAssault, BaseProviderBorgModule, BaseFactionGearOtherFactionT2 ]
@@ -782,6 +785,6 @@
     moduleId: Security
     items:
     - WeaponRifleMAWCFulcrumBorg
-    - WeaponMawcClaw
+    - WeaponMawcTalonBorg
   - type: BorgModuleIcon
     icon: { sprite: _Mono/Interface/Action/actions_borg.rsi, state: MAWCassault }
