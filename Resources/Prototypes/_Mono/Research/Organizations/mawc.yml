@@ -23,7 +23,7 @@
   - ScrapBag
   technologyPrerequisites:
   - UniversalMaterialResearchT1
-  position: 3, -16
+  position: 3, -17
 
 ### T2
 - type: technology
@@ -37,7 +37,7 @@
   - ScrapBag
   technologyPrerequisites:
   - UniversalMaterialResearchT2
-  position: 3, -17
+  position: 3, -18
 
 - type: technology
   id: MAWCWeaponsBasic
