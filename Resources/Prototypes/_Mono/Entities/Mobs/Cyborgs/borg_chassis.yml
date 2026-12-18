@@ -300,7 +300,8 @@
     - mawcassault
     - mawccqc
     - mawcsiege
-    - mawcsupport
+    - mawcengi
+    - mawcmedi
     inherentRadioChannels:
     - Mawc
     - MawcCommand
@@ -368,11 +369,21 @@
 
 ###Support
 - type: entity
-  id: MAWCBorgChassisSupport
+  id: MAWCBorgChassisEngi
   parent: BorgChassisSelectableMAWC
   name: MAWC Support Silicon
   components:
   - type: BorgSwitchableType
-    selectedBorgType: mawcsupport
+    selectedBorgType: mawcengi
   - type: BorgSwitchableSubtype
-    borgSubtype: mawcsupport_default
+    borgSubtype: mawcsupport_engi
+
+- type: entity
+  id: MAWCBorgChassisMedi
+  parent: BorgChassisSelectableMAWC
+  name: MAWC Support Silicon
+  components:
+  - type: BorgSwitchableType
+    selectedBorgType: mawcmedi
+  - type: BorgSwitchableSubtype
+    borgSubtype: mawcsupport_medi

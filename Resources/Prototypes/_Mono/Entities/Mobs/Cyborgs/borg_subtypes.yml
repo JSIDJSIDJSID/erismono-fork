@@ -80,7 +80,13 @@
   dummyPrototype: MAWCBorgChassisSiege
 #Support
 - type: borgSubtype
-  parentBorgType: mawcsupport
+  parentBorgType: mawcengi
+  id: mawcsupport_engi
+  spritePath: _Mono/Mobs/Silicon/MAWC/mawcchassis.rsi
+  dummyPrototype: MAWCBorgChassisEngi
+
+- type: borgSubtype
+  parentBorgType: mawcmedi
   id: mawcsupport_default
   spritePath: _Mono/Mobs/Silicon/MAWC/mawcchassis.rsi
-  dummyPrototype: MAWCBorgChassisSupport
+  dummyPrototype: MAWCBorgChassisMedi

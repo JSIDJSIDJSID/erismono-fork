@@ -64,8 +64,10 @@ borg-type-mawccqc-name = MAWC 'Knight' Silicon
 borg-type-mawccqc-desc = An assault frame with its gun pods loaded with a Flanker SMG on the left and an Intruder shotgun on the right. Mulches whatever's in front if given the chance.
 borg-type-mawcsiege-name = MAWC 'Bishop' Silicon
 borg-type-mawcsiege-desc = An assault frame with a stabilized Stonehenge mounted on the left gun pod and a custom-tailored, breach oriented Intruder shotgun on the right gun pod. Holds the angles, Tank killer.
-borg-type-mawcsupport-name = MAWC Support Silicon
-borg-type-mawcsupport-desc = A lean, armored machine fitted with a special generator and manipulators fitted with tools. It hums constantly when you stand near it.
+borg-type-mawcengi-name = MAWC 'Architect' Silicon
+borg-type-mawcengi-desc = A lean, armored machine fitted with a special generator and manipulators fitted with tools. It hums constantly when you stand near it.
+borg-type-mawcmedi-name = MAWC 'Corpsman' Silicon
+borg-type-mawcmedi-desc = A lean, armored machine fitted with a special generator and manipulators fitted with tools. It hums constantly when you stand near it.
 
 petting-success-mawc-cyborg = You pet {THE($target)} on {POSS-ADJ($target)} smooth, metallic head.
 petting-failure-mawc-combat-cyborg = You reach out to pet {THE($target)}, but {POSS-ADJ($target)} points its heavy weapons at you to reconsider!
