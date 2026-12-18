@@ -156,6 +156,11 @@
   id: BorgModuleMAWCStandardAssaultMini
   result: BorgModuleMAWCStandardAssaultMini
 
+- type: latheRecipe
+  parent: MonoHardsuitT2RecipeMAWC #Not a module, shield upgrade.....
+  id: ClothingHeadShieldBorgMAWC
+  result: ClothingHeadShieldBorgMAWC
+
 #Combat
 - type: latheRecipe
   parent: MonoModuleCombatT2RecipeMAWC

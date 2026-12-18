@@ -356,11 +356,11 @@
 
 - type: entity
   parent: [ SuitStorageWallmount, SuitStorageMAWCHarvestman ]
-  id: SuitStorageWallmountMAWCCarpenter
+  id: SuitStorageWallmountMAWCHarvestman
 
 - type: entity
   parent: [ SuitStorageWallmount, SuitStorageMAWCPillbug ]
-  id: SuitStorageWallmountMAWCWeaver
+  id: SuitStorageWallmountMAWCPillbug
 
 - type: entity
   parent: [ SuitStorageWallmount, SuitStorageMAWCWidowmaker ]

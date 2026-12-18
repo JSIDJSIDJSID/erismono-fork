@@ -66,6 +66,7 @@
   id: MonoMAWCGearDynamic
   recipes:
   - ClothingOuterHardsuitMAWCPillbugMAWC
+  - ClothingHeadShieldBorgMAWC
   - ClothingOuterHardsuitMAWCWidowmakerMAWC
   - ClothingMaskVisorMAWCAdvanced
   - ClothingMaskVisorMAWCNight

@@ -45,7 +45,7 @@
   entityIcon: WeaponSubMachineGunMAWCFlanker
   discipline: MAWC
   tier: 2
-  cost: 30000
+  cost: 35000
   recipeUnlocks:
   - WeaponRifleMAWCFulcrumMAWC
   - WeaponSubMachineGunMAWCFlankerMAWC
@@ -123,7 +123,7 @@
   entityIcon: WeaponRifleMAWCStonehenge
   discipline: MAWC
   tier: 3
-  cost: 30000
+  cost: 65000
   recipeUnlocks:
   - WeaponRifleMAWCStonehengeMAWC
   - WeaponMawcTalonMAWC
@@ -160,3 +160,16 @@
   - UniversalMaterialResearchT3
   - AdvancedProcessing
   position: -5, -26
+
+- type: technology
+  id: MAWCBorgShield
+  name: research-technology-mawc-scrap
+  entityIcon: ClothingHeadShieldBorgMAWC
+  discipline: MAWC
+  tier: 3
+  cost: 45000
+  recipeUnlocks:
+  - ClothingHeadShieldBorgMAWC
+  technologyPrerequisites:
+  - MAWCScrap
+  position: -6, -27
