@@ -30,8 +30,10 @@
       collection: MAWCAmr
   - type: HeatAmmoProvider
     proto: BulletMAWCStonehenge
-    maxHeat: 8
-    heatDissipation: 0.066667
+    maxHeat: 10
+    spindownTime: 3
+    ventBoostFactor: 1.6
+    ventBoostDuration: 2
   - type: EyeCursorOffset
     maxOffset: 10
     pvsIncrease: 2

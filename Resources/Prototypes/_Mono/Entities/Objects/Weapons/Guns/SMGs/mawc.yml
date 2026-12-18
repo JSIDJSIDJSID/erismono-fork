@@ -35,8 +35,11 @@
   - type: HeatAmmoProvider
     proto: BulletMAWCFlanker
     maxHeat: 30
-    heatDissipation: 2
-    heatDissipationFactor: -0.875
+    heatDissipation: 14
+    coolingDelay: 0.1
+    spindownTime: 1
+    ventBoostFactor: 1.6
+    ventBoostDuration: 2
   - type: Wieldable #Instead of parenting from base_wieldable so the borg version doesnt have angle penalty, standard version was altered to have penalty
     unwieldOnUse: false
 

@@ -35,7 +35,10 @@
   - type: HeatAmmoProvider
     proto: BulletMAWCGame
     maxHeat: 16
-    heatDissipation: 1.333333
+    heatDissipation: 10
+    coolingDelay: 0.35
+    spindownTime: 1
+    ventBoostFactor: 1.6
   - type: MeleeWeapon
     attackRate: 1.1
     damage:
@@ -82,5 +85,10 @@
       path: /Audio/_Mono/Weapons/Guns/SmallArms/Gunshots/gauss_cannon_fire_01.ogg
   - type: HeatAmmoProvider
     proto: BulletMAWCHeartpiercer
-    maxHeat: 1.1
-    heatDissipation: 0.166667
+    maxHeat: 10
+    heatPerShot: 10
+    heatDissipation: 3
+    coolingDelay: 0 #Has a long venting time already
+    spindownTime: 0
+    ventBoostFactor: 2
+    ventBoostDuration: 4

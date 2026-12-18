@@ -42,8 +42,8 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 14
-        Heat: 8
+        Piercing: 20
+        Heat: 6
     armorPenetration: 0.1
 
 - type: entity
@@ -189,10 +189,10 @@
         components:
         - Machine
         - Computer
-      min: 10
-      max: 15
+      min: 15
+      max: 20
     - whitelist:
         tags:
         - Wall
-      min: 1
-      max: 1
+      min: 3
+      max: 7
