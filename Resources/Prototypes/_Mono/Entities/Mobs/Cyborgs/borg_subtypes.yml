@@ -82,6 +82,7 @@
 
 - type: borgSubtype
   parentBorgType: mawcmedi
-  id: mawcsupport_medi
+  id: mawcsupport_default
   spritePath: _Mono/Mobs/Silicon/MAWC/mawcchassis.rsi
+  dummyPrototype: MAWCBorgChassisMedi
   dummyPrototype: MAWCBorgChassisMedi

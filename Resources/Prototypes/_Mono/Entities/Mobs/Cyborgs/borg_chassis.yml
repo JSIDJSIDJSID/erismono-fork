@@ -302,6 +302,8 @@
     - mawcsiege
     - mawcengi
     - mawcmedi
+    - mawcengi
+    - mawcmedi
     inherentRadioChannels:
     - Mawc
     - MawcCommand
@@ -383,19 +385,9 @@
     borgSubtype: mawcsupport_engi
 
 - type: entity
-  id: MAWCBorgChassisEngi
-  parent: BorgChassisSelectableMAWCSupport
-  name: MAWC "Forester" Silicon
-  components:
-  - type: BorgSwitchableType
-    selectedBorgType: mawcengi
-  - type: BorgSwitchableSubtype
-    borgSubtype: mawcsupport_engi
-
-- type: entity
-  id: MAWCBorgChassisMedi
-  parent: BorgChassisSelectableMAWCSupport
-  name: MAWC "Mercy" Silicon
+  id: MAWCBorgChassisSupport
+  parent: BorgChassisSelectableMAWC
+  name: MAWC Support Silicon
   components:
   - type: BorgSwitchableType
     selectedBorgType: mawcmedi
