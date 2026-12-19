@@ -538,7 +538,6 @@
     - BorgModuleMAWCUniversal
 
 ###Support
-###Support
 - type: entity
   id: BorgModuleMAWCToolset
   parent: [ BorgModuleMAWCSupport, BaseProviderBorgModule, BaseFactionGearOtherFactionT0 ]
