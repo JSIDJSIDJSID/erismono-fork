@@ -150,6 +150,10 @@
   id: BorgModuleMAWCMedic
   result: BorgModuleMAWCMedic
 
+- type: latheRecipe
+  parent: MonoModuleT2RecipeMAWC
+  id: BorgModuleMAWCMedicSurg
+  result: BorgModuleMAWCMedicSurg
 #Universal
 - type: latheRecipe
   parent: MonoModuleT2RecipeMAWC
