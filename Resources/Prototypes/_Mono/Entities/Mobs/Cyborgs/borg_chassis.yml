@@ -299,6 +299,7 @@
     typeWhitelist:
     - mawcassault
     - mawccqc
+    - mawcsiege
     - mawcengi
     - mawcmedi
     inherentRadioChannels:
@@ -310,15 +311,6 @@
     - Science
     - Supply
     - Traffic
-  - type: NightVision # Gen 3 wide-quadtube
-    relayOverlay: false
-    goggleEffect: true
-    viewCircleRadius: 450
-    viewCircleCount: 3
-    viewCircleSpacing: 260
-    action: ActionToggleNightVision
-    phosphorColor: "#41D7D9"
-    lightingColor: "#FFFFFF32"
 
 - type: entity
   id: BorgChassisSelectableMAWCAssault
@@ -344,6 +336,7 @@
 - type: entity
   id: MAWCBorgChassisAssault
   parent: BorgChassisSelectableMAWCAssault
+  parent: BorgChassisSelectableMAWCAssault
   name: MAWC 'Rook' Silicon
   components:
   - type: BorgSwitchableType
@@ -362,6 +355,7 @@
 - type: entity
   id: MAWCBorgChassisCQC
   parent: BorgChassisSelectableMAWCAssault
+  parent: BorgChassisSelectableMAWCAssault
   name: MAWC 'Knight' Silicon
   components:
   - type: BorgSwitchableType
@@ -379,6 +373,16 @@
 
 ###Support
 - type: entity
+  id: MAWCBorgChassisSiege
+  parent: BorgChassisSelectableMAWCAssault
+  name: MAWC 'Bishop' Silicon
+  components:
+  - type: BorgSwitchableType
+    selectedBorgType: mawcengi
+  - type: BorgSwitchableSubtype
+    borgSubtype: mawcsupport_engi
+
+- type: entity
   id: MAWCBorgChassisEngi
   parent: BorgChassisSelectableMAWCSupport
   name: MAWC "Forester" Silicon
@@ -395,5 +399,7 @@
   components:
   - type: BorgSwitchableType
     selectedBorgType: mawcmedi
+    selectedBorgType: mawcmedi
   - type: BorgSwitchableSubtype
+    borgSubtype: mawcsupport_medi
     borgSubtype: mawcsupport_medi

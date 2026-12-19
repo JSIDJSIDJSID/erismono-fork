@@ -361,6 +361,8 @@
 - type: borgType
   id: mawcengi
   dummyPrototype: MAWCBorgChassisEngi
+  id: mawcengi
+  dummyPrototype: MAWCBorgChassisEngi
   extraModuleCount: 1
   moduleWhitelist:
     tags:
@@ -389,7 +391,7 @@
 - type: borgType
   id: mawcmedi
   dummyPrototype: MAWCBorgChassisMedi
-  extraModuleCount: 0
+  extraModuleCount: 1
   moduleWhitelist:
     tags:
     - BorgModuleMAWCUniversal
@@ -397,7 +399,6 @@
   defaultModules:
   - BorgModuleMAWCMedic
   - BorgModuleMAWCMedicSurg
-  - BorgModuleMAWCToolsetUniversal
   - BorgModuleMAWCStandardAssaultMini
   addComponents:
   - type: ShowHealthBars
