@@ -386,7 +386,7 @@
   spriteNoMindState: engineer_l
   spriteToggleLightState: engineer_l
   petSuccessString: petting-success-mawc-cyborg
-  petFailureString: petting-failure-mawc-combat-cyborg
+  petFailureString: petting-failure-mawc-support-cyborg
 
 - type: borgType
   id: mawcmedi
@@ -398,6 +398,7 @@
     - BorgModuleMAWCSupport
   defaultModules:
   - BorgModuleMAWCMedic
+  - BorgModuleMAWCMedicSurg
   - BorgModuleMAWCStandardAssaultMini
   addComponents:
   - type: ShowHealthBars
@@ -408,9 +409,9 @@
   - type: ShowJobIcons
   - type: ShowHealthIcons
   inventoryTemplateId: borgShort
-  spriteBodyState: engineer
-  spriteHasMindState: engineer_l
-  spriteNoMindState: engineer_l
-  spriteToggleLightState: engineer_l
+  spriteBodyState: medical
+  spriteHasMindState: medical_l
+  spriteNoMindState: medical_l
+  spriteToggleLightState: medical_l
   petSuccessString: petting-success-mawc-cyborg
-  petFailureString: petting-failure-mawc-combat-cyborg
+  petFailureString: petting-failure-mawc-support-cyborg

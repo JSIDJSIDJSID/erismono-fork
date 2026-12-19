@@ -334,6 +334,26 @@
       color: "#4f94ad"
       requireDetailRange: true
 
+- type: entity
+  id: BorgChassisSelectableMAWCAssault
+  parent: BorgChassisSelectableMAWC
+  components:
+  - type: ExtendDescription
+    descriptionList:
+    - description: Due to this silicons alien design it cannot fit any standard-issue modules, only accepting special MAWC upgrades meant for combat models.
+      color: "#4f94ad"
+      requireDetailRange: true
+
+- type: entity
+  id: BorgChassisSelectableMAWCSupport
+  parent: BorgChassisSelectableMAWC
+  components:
+  - type: ExtendDescription
+    descriptionList:
+    - description: Due to this silicons alien design it cannot fit any standard-issue modules, only accepting special MAWC upgrades meant for support models.
+      color: "#4f94ad"
+      requireDetailRange: true
+
 ###Combat
 - type: entity
   id: MAWCBorgChassisAssault
@@ -377,6 +397,7 @@
 - type: entity
   id: MAWCBorgChassisSiege
   parent: BorgChassisSelectableMAWCAssault
+  parent: BorgChassisSelectableMAWCAssault
   name: MAWC 'Bishop' Silicon
   components:
   - type: BorgSwitchableType
@@ -385,9 +406,19 @@
     borgSubtype: mawcsupport_engi
 
 - type: entity
-  id: MAWCBorgChassisSupport
-  parent: BorgChassisSelectableMAWC
-  name: MAWC Support Silicon
+  id: MAWCBorgChassisEngi
+  parent: BorgChassisSelectableMAWCSupport
+  name: MAWC "Forester" Silicon
+  components:
+  - type: BorgSwitchableType
+    selectedBorgType: mawcengi
+  - type: BorgSwitchableSubtype
+    borgSubtype: mawcsupport_engi
+
+- type: entity
+  id: MAWCBorgChassisMedi
+  parent: BorgChassisSelectableMAWCSupport
+  name: MAWC "Mercy" Silicon
   components:
   - type: BorgSwitchableType
     selectedBorgType: mawcmedi
