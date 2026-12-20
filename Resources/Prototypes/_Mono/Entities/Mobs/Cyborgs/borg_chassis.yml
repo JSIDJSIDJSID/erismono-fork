@@ -299,9 +299,6 @@
     typeWhitelist:
     - mawcassault
     - mawccqc
-    - mawcsiege
-    - mawcengi
-    - mawcmedi
     - mawcengi
     - mawcmedi
     inherentRadioChannels:
@@ -394,17 +391,6 @@
       path: /Audio/_Mono/Weapons/Guns/SmallArms/Recharge/rescopicsound-sci-fi-weapon-recharge-reload-compact-01-233839.ogg
 
 ###Support
-- type: entity
-  id: MAWCBorgChassisSiege
-  parent: BorgChassisSelectableMAWCAssault
-  parent: BorgChassisSelectableMAWCAssault
-  name: MAWC 'Bishop' Silicon
-  components:
-  - type: BorgSwitchableType
-    selectedBorgType: mawcengi
-  - type: BorgSwitchableSubtype
-    borgSubtype: mawcsupport_engi
-
 - type: entity
   id: MAWCBorgChassisEngi
   parent: BorgChassisSelectableMAWCSupport
