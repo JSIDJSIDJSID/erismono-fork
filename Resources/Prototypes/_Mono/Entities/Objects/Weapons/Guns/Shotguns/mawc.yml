@@ -18,19 +18,18 @@
     - Back
     - suitStorage
   - type: Gun
-    fireRate: 3
+    fireRate: 1.4
     projectileSpeed: 50
     minAngle: 3
     maxAngle: 8
-    selectedMode: FullAuto
+    selectedMode: SemiAuto
     availableModes:
     - SemiAuto
-    - FullAuto
     soundGunshot:
       collection: MAWCShotgun
   - type: HeatAmmoProvider
     proto: PelletMAWCIntruderSlug
-    maxHeat: 12
+    maxHeat: 6
     heatDissipation: 0.666667
   - type: HeldSpeedModifier
     walkModifier: 0.9
@@ -42,11 +41,11 @@
   parent: WeaponShotgunMAWCIntruderBorg
   id: WeaponShotgunMAWCIntruder
   name: M-WC Type-6E "Intruder" shotgun
-  description: A respectable and hefty automatic shotgun. Programmed with special hardlight flechette shells, it rips through armor and walls like tissue paper.
+  description: A respectable and hefty automatic shotgun. Programmed with special hardlight buckshot shells.
   suffix: MAWC
   components:
   - type: GunRequiresWield
   - type: HeatAmmoProvider
     proto: PelletMAWCIntruderSpread
-    maxHeat: 12
+    maxHeat: 6
     heatDissipation: 0.666667

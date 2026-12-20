@@ -312,8 +312,9 @@
     - BorgModuleMAWCUniversal
     - BorgModuleMAWCAssault
   defaultModules:
-  - BorgModuleMAWCStandardAssaultToolkit
   - BorgModuleMAWCStandardAssault
+  - BorgModuleMAWCToolsetUniversal
+  - BorgModuleMAWCStandardAssaultToolkit
   inventoryTemplateId: borgShort
   spriteBodyState: assault
   spriteHasMindState: assault_l
@@ -338,8 +339,9 @@
     - BorgModuleMAWCUniversal
     - BorgModuleMAWCAssault
   defaultModules:
-  - BorgModuleMAWCStandardAssaultToolkit
   - BorgModuleMAWCStandardCQC
+  - BorgModuleMAWCToolsetUniversal
+  - BorgModuleMAWCStandardAssaultToolkit
   inventoryTemplateId: borgShort
   spriteBodyState: assault
   spriteHasMindState: assault_l
@@ -364,8 +366,9 @@
     - BorgModuleMAWCUniversal
     - BorgModuleMAWCAssault
   defaultModules:
-  - BorgModuleMAWCStandardAssaultToolkit
   - BorgModuleMAWCStandardSiege
+  - BorgModuleMAWCStandardAssaultToolkit
+  - BorgModuleMAWCToolsetUniversal
   inventoryTemplateId: borgShort
   spriteBodyState: assault
   spriteHasMindState: assault_l
@@ -413,7 +416,7 @@
 - type: borgType
   id: mawcmedi
   dummyPrototype: MAWCBorgChassisMedi
-  extraModuleCount: 1
+  extraModuleCount: 0
   moduleWhitelist:
     tags:
     - BorgModuleMAWCUniversal
@@ -421,6 +424,7 @@
   defaultModules:
   - BorgModuleMAWCMedic
   - BorgModuleMAWCMedicSurg
+  - BorgModuleMAWCToolsetUniversal
   - BorgModuleMAWCStandardAssaultMini
   addComponents:
   - type: ShowHealthBars

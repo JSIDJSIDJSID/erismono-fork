@@ -67,6 +67,6 @@
     viewCircleRadius: 450
     viewCircleCount: 3
     viewCircleSpacing: 260
-    phosphorColor: "#9cc589"
-    lightingColor: "#a1ab9d"
+    phosphorColor: "#41D7D9"
+    lightingColor: "#FFFFFF32"
   - type: IdentityBlocker

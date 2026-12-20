@@ -72,7 +72,7 @@
     - Belt
     - suitStorage
   - type: Gun
-    fireRate: 2
+    fireRate: 0.8
     minAngle: 2
     maxAngle: 10
     selectedMode: SemiAuto
@@ -82,5 +82,5 @@
       path: /Audio/_Mono/Weapons/Guns/SmallArms/Gunshots/gauss_cannon_fire_01.ogg
   - type: HeatAmmoProvider
     proto: BulletMAWCHeartpiercer
-    maxHeat: 2
+    maxHeat: 1.1
     heatDissipation: 0.166667

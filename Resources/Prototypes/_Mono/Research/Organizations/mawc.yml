@@ -113,6 +113,7 @@
   - BorgModuleMAWCConstruction
   - BorgModuleMAWCDeconstruction
   - BorgModuleMAWCToolset
+  - BorgModuleMAWCToolsetUniversal
   technologyPrerequisites:
   - UniversalMaterialResearchT2
   position: 6, -15

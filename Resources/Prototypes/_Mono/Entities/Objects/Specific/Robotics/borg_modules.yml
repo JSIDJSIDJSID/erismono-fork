@@ -541,7 +541,7 @@
 - type: entity
   id: BorgModuleMAWCToolset
   parent: [ BorgModuleMAWCSupport, BaseProviderBorgModule, BaseFactionGearOtherFactionT0 ]
-  name: MAWC compact toolset module
+  name: MAWC compact engineering toolset module
   components:
   - type: Sprite
     sprite: _Mono/Objects/Specific/Robotics/borgmodule.rsi
@@ -553,6 +553,7 @@
     items:
     - Omnitool #Why dont borgs get this by default? Its the same as normal tools but compact and meant for cyborgs in particular
     - WelderIndustrial
+    - Multitool
     - MaintenanceJack
     - trayScanner
     - GeigerCounter
@@ -731,6 +732,32 @@
       whitelist:
         components:
         - Jetpack
+
+- type: entity
+  id: BorgModuleMAWCToolsetUniversal
+  parent: [ BorgModuleMAWCUniversal, BaseProviderBorgModule, BaseFactionGearOtherFactionT0 ]
+  name: MAWC compact universal toolset module
+  components:
+  - type: Sprite
+    sprite: _Mono/Objects/Specific/Robotics/borgmodule.rsi
+    layers:
+    - state: basic_mawc
+    - state: tool_mawc
+  - type: ItemBorgModule
+    moduleId: Security
+    items:
+    - Omnitool
+    - Welder
+    - Multitool
+  - type: DroppableBorgModule
+    moduleId: FireExtinguisher
+    items:
+    - id: FireExtinguisher
+      whitelist:
+        tags:
+        - FireExtinguisher
+  - type: BorgModuleIcon
+    icon: { sprite: _Mono/Interface/Action/actions_borg.rsi, state: MAWCtools }
 
 ###Combat
 - type: entity

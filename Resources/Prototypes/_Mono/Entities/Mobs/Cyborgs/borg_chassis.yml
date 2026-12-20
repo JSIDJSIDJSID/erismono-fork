@@ -311,6 +311,15 @@
     - Science
     - Supply
     - Traffic
+  - type: NightVision # Gen 3 wide-quadtube
+    relayOverlay: false
+    goggleEffect: true
+    viewCircleRadius: 450
+    viewCircleCount: 3
+    viewCircleSpacing: 260
+    action: ActionToggleNightVision
+    phosphorColor: "#41D7D9"
+    lightingColor: "#FFFFFF32"
 
 - type: entity
   id: BorgChassisSelectableMAWCAssault

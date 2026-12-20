@@ -18,7 +18,7 @@
     - Back
     - suitStorage
   - type: Gun
-    fireRate: 2.5
+    fireRate: 1
     projectileSpeed: 90
     minAngle: 1
     maxAngle: 3
@@ -29,7 +29,7 @@
       collection: MAWCAmr
   - type: HeatAmmoProvider
     proto: BulletMAWCStonehenge
-    maxHeat: 4
+    maxHeat: 2.5
     heatDissipation: 0.066667
   - type: EyeCursorOffset
     maxOffset: 10
@@ -39,11 +39,15 @@
     sprintModifier: 0.55
   - type: Wieldable #Instead of parenting from base_wieldable so the borg version doesnt have angle penalty, its force wield anyways
     unwieldOnUse: false
+  - type: WieldDelay
+    baseDelay: 0.8
+    modifiedDelay: 0.8
+    preventFiring: true
 
 - type: entity
   parent: WeaponRifleMAWCStonehengeBorg
   id: WeaponRifleMAWCStonehenge
-  suffix: MAWC, cyborg
+  suffix: MAWC
   components:
   - type: GunRequiresWield
   - type: CursorOffsetRequiresWield
