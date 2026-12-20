@@ -10,7 +10,7 @@
   assignedCompany: MAWC
   canBeAntag: false
   icon: JobIconBorg
-  hideConsoleVisibility: false
+  hideConsoleVisibility: true
   supervisors: job-supervisors-hire
   jobEntity: PlayerBorgMAWC
   applyTraits: false

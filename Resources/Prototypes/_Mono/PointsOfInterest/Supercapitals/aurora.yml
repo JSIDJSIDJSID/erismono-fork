@@ -11,7 +11,7 @@
   - type: IFF
     color: "#ffc759"
     flags: [HideLabel]
-    readOnly: false
+    readOnly: true
   - type: WorldGenDistanceCarver
     distanceThresholds:
     # Dead zone

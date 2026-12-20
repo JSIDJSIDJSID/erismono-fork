@@ -73,9 +73,10 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 12
+        Piercing: 12 #as good as .45 acp
         Heat: 8
-    armorPenetration: 0.05
+        Structural: 20
+    armorPenetration: 0.2
 
 - type: entity
   id: BulletMAWCFulcrum
@@ -102,19 +103,13 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Piercing: 20
-        Heat: 20
-        Structural: 500
-    armorPenetration: 0.9
-  - type: HitscanStaminaDamage
-    staminaDamage: 20
+        Piercing: 29.125
+        Heat: 29.125
+        Structural: 80
+    armorPenetration: 0.5
   - type: HitscanMultiRaycast
     maxPierce: 1 # This is going to be so fucking funny. Alas, the dream is dead.
     maxDistance: 200
-    collisionMask:
-    - Impassable
-    - Opaque
-    - HighImpassable
 
 - type: entity
   id: PelletMAWCIntruder
@@ -127,7 +122,8 @@
       types:
         Piercing: 8
         Heat: 3
-    armorPenetration: 0.1
+        Structural: 10
+    armorPenetration: 0.25
 
 - type: entity
   id: PelletMAWCIntruderSpread

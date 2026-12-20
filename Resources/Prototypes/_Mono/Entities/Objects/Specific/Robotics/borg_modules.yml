@@ -807,24 +807,6 @@
     icon: { sprite: _Mono/Interface/Action/actions_borg.rsi, state: MAWCcqc }
 
 - type: entity
-  id: BorgModuleMAWCStandardSiege
-  parent: [ BorgModuleMAWCAssault, BaseProviderBorgModule, BaseFactionGearOtherFactionT0 ]
-  name: MAWC compact siege module
-  components:
-  - type: Sprite
-    sprite: _Mono/Objects/Specific/Robotics/borgmodule.rsi
-    layers:
-    - state: advanced_mawc
-    - state: siege_mawc
-  - type: ItemBorgModule
-    moduleId: Security
-    items:
-    - WeaponRifleMAWCStonehengeBorg
-    - WeaponShotgunMAWCIntruderBorg
-  - type: BorgModuleIcon
-    icon: { sprite: _Mono/Interface/Action/actions_borg.rsi, state: MAWCsentry }
-
-- type: entity
   id: BorgModuleMAWCStandardAssault
   parent: [ BorgModuleMAWCAssault, BaseProviderBorgModule, BaseFactionGearOtherFactionT0 ]
   name: MAWC compact assault module

@@ -47,10 +47,10 @@
   - !type:DepartmentTimeRequirement
     department: MAWC
     time: 54000
+  - !type:SpeciesRequirement
+    species: [Reptilian, Hydrakin]
   alternateRequirementSets:
     overallPlaytime:
-    - !type:SpeciesRequirement
-      species: [Reptilian, Hydrakin]
     - !type:OverallPlaytimeRequirement
       time: 180000
   startingGear: MAWCGear
@@ -63,7 +63,7 @@
   weight: 10
   displayWeight: 20
   accessGroups: [GeneralAccess]
-  access: [MAWC, MAWCCarpenter]
+  access: [MAWC, MAWCCarpenter, MAWCInitiate]
   special:
   - !type:AddImplantSpecial
     implants: [ MawcTrackingImplant ]
@@ -83,10 +83,10 @@
   - !type:DepartmentTimeRequirement
     department: MAWC
     time: 90000
+  - !type:SpeciesRequirement
+    species: [Reptilian, Hydrakin]
   alternateRequirementSets:
     overallPlaytime:
-    - !type:SpeciesRequirement
-      species: [Reptilian, Hydrakin]
     - !type:OverallPlaytimeRequirement
       time: 360000
   startingGear: MAWCGear
@@ -99,7 +99,7 @@
   weight: 10
   displayWeight: 30
   accessGroups: [GeneralAccess]
-  access: [MAWC, MAWCAcolyte]
+  access: [MAWC, MAWCAcolyte, MAWCInitiate, MAWCCarpenter]
   special:
   - !type:AddImplantSpecial
     implants: [ MawcTrackingImplant ]
@@ -124,8 +124,6 @@
     time: 216000
   alternateRequirementSets:
     overallPlaytime:
-    - !type:SpeciesRequirement
-      species: [Reptilian, Hydrakin]
     - !type:OverallPlaytimeRequirement
       time: 720000
   startingGear: MAWCGear
@@ -138,7 +136,7 @@
   weight: 10
   displayWeight: 40
   accessGroups: [GeneralAccess]
-  access: [MAWC, MAWCSeraph]
+  access: [MAWC, MAWCSeraph, MAWCAcolyte, MAWCInitiate, MAWCCarpenter]
   special:
   - !type:AddImplantSpecial
     implants: [ MawcTrackingImplant ]
