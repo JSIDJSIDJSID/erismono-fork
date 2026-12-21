@@ -3,7 +3,7 @@
   id: WeaponRifleMAWCStonehenge
   suffix: MAWC
   name: M-HW Stonehenge anti-material rifle
-  description: A high caliber rifle classified under AT weapon specifications, yet deceptively light and ergonomic for its class. Rumored to have been designed to challenge the TSFMC Xian.
+  description: A High caliber Anti-Materiel rifle designed under heavy weapon specifications. Large yet light, the recoil is nothing to scoff at despite its shoulder-mount design. A strong contender for known marksman weapons in the sector.
   components:
   - type: Sprite
     sprite: _Mono/Objects/Weapons/Guns/Battery/stonehenge.rsi

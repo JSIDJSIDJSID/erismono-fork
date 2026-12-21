@@ -51,7 +51,7 @@
   parent: BaseWeaponMAWC
   id: WeaponRevolverMAWC
   name: M-WC "Heartpiercer" rail revolver
-  description: A heavy railgun revolver issued to the Seraph.
+  description: A hybrid rail-coil revolver that accelerates hardlight slugs to several times the speed of sound in one trigger pull, designed with a custom made handle and the name of the Seraph written on the barrel. You're more suprised on how this thing is even ergonomic with that barrel length.
   components:
   - type: Sprite
     sprite: _Mono/Objects/Weapons/Guns/Battery/heartpiercer.rsi

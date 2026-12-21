@@ -361,8 +361,6 @@
 - type: borgType
   id: mawcengi
   dummyPrototype: MAWCBorgChassisEngi
-  id: mawcengi
-  dummyPrototype: MAWCBorgChassisEngi
   extraModuleCount: 1
   moduleWhitelist:
     tags:

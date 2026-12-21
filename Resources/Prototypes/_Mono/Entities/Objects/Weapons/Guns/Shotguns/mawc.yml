@@ -18,13 +18,14 @@
     - Back
     - suitStorage
   - type: Gun
-    fireRate: 1.4
+    fireRate: 2.6
     projectileSpeed: 50
     minAngle: 3
     maxAngle: 8
-    selectedMode: SemiAuto
+    selectedMode: FullAuto
     availableModes:
     - SemiAuto
+    - FullAuto
     soundGunshot:
       collection: MAWCShotgun
   - type: HeatAmmoProvider
@@ -41,7 +42,7 @@
   parent: WeaponShotgunMAWCIntruderBorg
   id: WeaponShotgunMAWCIntruder
   name: M-WC Type-6E "Intruder" shotgun
-  description: A respectable and hefty automatic shotgun. Programmed with special hardlight buckshot shells.
+  description: A semi-ergonomic automatic shotgun designed for rapid boarding and breaching, with a custom tuned cyclical reciever and high rate of fire. Has an almost feral kick to its firing that demands your respect.
   suffix: MAWC
   components:
   - type: GunRequiresWield
