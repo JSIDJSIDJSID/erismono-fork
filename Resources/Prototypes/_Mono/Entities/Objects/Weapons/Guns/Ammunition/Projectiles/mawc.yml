@@ -103,9 +103,8 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Piercing: 29.125
-        Heat: 29.125
-        Structural: 80
+        Piercing: 17.5
+        Heat: 10
     armorPenetration: 0.5
   - type: HitscanMultiRaycast
     maxPierce: 1 # This is going to be so fucking funny. Alas, the dream is dead.
