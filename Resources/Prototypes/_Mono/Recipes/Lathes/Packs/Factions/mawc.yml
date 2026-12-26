@@ -84,7 +84,6 @@
   - BorgModuleMAWCStandardAssaultMini #Start/End of Universal
   - BorgModuleMAWCStandardAssaultToolkit #Start of assault
   - BorgModuleMAWCStandardCQC
-  - BorgModuleMAWCStandardSiege
   - BorgModuleMAWCStandardAssault #End of assault
 
 - type: latheRecipePack

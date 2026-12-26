@@ -336,13 +336,11 @@
     speaks:
     - TauCetiBasic
     - RobotTalk
-    - Freespeak
     - Hydraspeak
     - Draconic
     understands:
     - TauCetiBasic
     - RobotTalk
-    - Freespeak
     - Hydraspeak
     - Draconic
   - type: CollectiveMind

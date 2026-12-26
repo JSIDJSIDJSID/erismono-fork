@@ -128,7 +128,6 @@
   recipeUnlocks:
   - WeaponRifleMAWCStonehengeMAWC
   - WeaponMawcTalonMAWC
-  - BorgModuleMAWCStandardSiege
   technologyPrerequisites:
   - MAWCWeaponsBasic
   - UniversalMaterialResearchT3

@@ -180,8 +180,3 @@
   parent: MonoModuleCombatT2RecipeMAWC
   id: BorgModuleMAWCStandardAssault
   result: BorgModuleMAWCStandardAssault
-
-- type: latheRecipe
-  parent: MonoModuleCombatT3RecipeMAWC
-  id: BorgModuleMAWCStandardSiege
-  result: BorgModuleMAWCStandardSiege
