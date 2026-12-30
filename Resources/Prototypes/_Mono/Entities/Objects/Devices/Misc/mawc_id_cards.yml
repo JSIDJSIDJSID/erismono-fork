@@ -65,3 +65,16 @@
     - state: carpenter
     - state: card-overlay
       shader: unshaded
+
+- type: entity
+  parent: BaseMAWCIDCard
+  id: MAWCInitiateIDCardKobold
+  name: MAWC Kobold Assistant ID card
+  components:
+  - type: PresetIdCard
+    job: MAWCInitiate
+  - type: Sprite
+    layers:
+    - state: initiate
+    - state: card-overlay
+      shader: unshaded

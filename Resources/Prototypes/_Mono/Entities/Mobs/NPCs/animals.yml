@@ -9,16 +9,17 @@
     prob: 0.0
 
 - type: entity
-  name: lizzy #Weh
-  parent: MobLizard #100% real dragon not a small lizard trust
+  name: Lizzy
+  parent: MobBaseKobold
   id: MobLizardMAWC
-  description: A not-so harmless dragon, given advanced compounds that increase its intelligence and strength, this lizard is capable of both reasoning and tearing your face off. Prone to bite initiates, beware! Comes with an implanted MAWC radio and can speak draconic or hydraspeak!
+  description: A smarter, not-so harmless "dragon". May bite the initiates...
   components:
   - type: Butcherable
     spawned:
-    - id: FoodMeatDragon #If any MAWC staff butcher the pet lizard they are valid to be smited
+    - id: FoodMeatDragon #If any MAWC staff butcher the pet "dragon" they are valid to be smited
       amount: 1
   - type: GhostRole
+    prob: 1
     allowMovement: true
     allowSpeech: true
     makeSentient: true
@@ -29,52 +30,36 @@
     factions:
     - Dragon #Makes carp not attack him nor NPC dragons, funny
     - MAWC
-  - type: Speech
-    speechVerb: LargeMob
-  - type: GhostTakeoverAvailable
-  - type: MeleeWeapon
-    altDisarm: false
-    soundHit:
-      path: /Audio/Weapons/Xeno/alien_claw_flesh3.ogg
-    damage:
-      types:
-        Piercing: 6
-        Slash: 4
-        Structural: 12
   - type: InteractionPopup
-    successChance: 0.2
+    successChance: 0.8
     interactSuccessString: petting-success-dragon
     interactFailureString: petting-failure-dragon
     interactFailureSound:
       path: /Audio/Animals/space_dragon_roar.ogg
-  - type: MobThresholds
-    thresholds:
-      0: Alive
-      60: Critical #Look ma! Im big and strong like a real dragon!
-      80: Dead
-  - type: Tag
-    tags:
-    - DoorBumpOpener
-  - type: IntrinsicRadioTransmitter
-    channels:
-    - Mawc
-  - type: ActiveRadio
-    channels:
-    - Mawc
   - type: LanguageKnowledge
     speaks:
     - Draconic
     - Hydraspeak
     - Serunomadi
+    - Kobold
     understands:
     - Hydraspeak
     - Draconic
     - Serunomadi
-  - type: ReplacementAccent
-    accent: kobold
+    - Kobold
   - type: Company
     companyName: MAWC
   - type: AutoImplant
     implants:
     - MawcTrackingImplant
     - RadioImplantMAWC
+  - type: MobThresholds #Same as the syndicate kobold
+    thresholds:
+      0: Alive
+      100: Critical
+      200: Dead
+  - type: Loadout
+    prototypes: [MAWCKoboldGear]
+  - type: Damageable
+    damageContainer: Biological
+    damageModifierSet: Scale

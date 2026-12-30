@@ -160,3 +160,34 @@
       map: [in-use-overlay]
       shader: unshaded
       visible: false
+
+- type: entity
+  parent: BaseMAWCPDA
+  id: MAWCInitiatePDAKobold
+  name: MAWC Kobold Assistant PDA
+  components:
+  - type: Pda
+    id: MAWCInitiateIDCardKobold
+  - type: PdaVisuals
+    stateWithIdCard: initiate-on
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType: !type:String initiate-off
+  - type: Sprite
+    layers:
+    - state: initiate-off
+      map: [enum.PdaVisualLayers.Base]
+    - state: light_overlay
+      sprite: _NF/Objects/Devices/pda.rsi
+      map: [enum.PdaVisualLayers.Flashlight]
+      shader: unshaded
+      visible: false
+    - state: id_overlay
+      sprite: _NF/Objects/Devices/pda.rsi
+      map: [enum.PdaVisualLayers.IdLight]
+      shader: unshaded
+      visible: false
+    - state: pda-overlay
+      map: [in-use-overlay]
+      shader: unshaded
+      visible: false

@@ -1,9 +1,9 @@
 - type: entity
   id: WeaponTurretLaserMAWC
-  name: M-WC ST-183 Beamer
+  name: M-WC ST-82 Beamer
   suffix: MAWC, Imprint
   description:
-    An older version of MAWC turrets, out of standard production but still effective at minor defense.
+    An outdated version of MAWCs turrets, out of standard production but still effective at defense.
   parent:
   - WeaponTurretLaserTSFMC
   components:
@@ -14,25 +14,40 @@
     - state: base
     - state: MAWCturret_glow
   - type: Gun
-    fireRate: 2
+    fireRate: 1
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/laser.ogg
       params:
         variation: 0.125
   - type: HitscanBatteryAmmoProvider
-    proto: RedLightLaser
+    proto: RedHeavyLaser
     fireCost: 10
   - type: NpcFactionMember
     factions:
     - MAWCTurret
+    - MAWC
   - type: Destructible
     thresholds:
       - trigger:
           !type:DamageTrigger
-          damage: 300
+          damage: 335 #Overflow or something
         behaviors:
           - !type:DoActsBehavior
             acts: [ "Destruction" ]
+      - trigger:
+          !type:DamageTrigger
+          damage: 325
+        behaviors:
+          - !type:DoActsBehavior
+            acts: [ "Destruction" ]
+          - !type:PlaySoundBehavior
+            sound:
+              collection: MetalGlassBreak
+          - !type:SpawnEntitiesBehavior
+            spawn:
+              SheetSteel1:
+                min: 3
+                max: 5
   - type: Construction
     deconstructionTarget: null
     graph: WeaponTurretLaserMAWCPackingGraph
@@ -92,9 +107,28 @@
     maxHeatDamage: 1
     ventSound:
       collection: MAWCReload
-  - type: NpcFactionMember
-    factions:
-    - MAWCTurret
+  - type: Destructible
+    thresholds:
+      - trigger:
+          !type:DamageTrigger
+          damage: 610 #Overflow or something
+        behaviors:
+          - !type:DoActsBehavior
+            acts: [ "Destruction" ]
+      - trigger:
+          !type:DamageTrigger
+          damage: 600
+        behaviors:
+          - !type:DoActsBehavior
+            acts: [ "Destruction" ]
+          - !type:PlaySoundBehavior
+            sound:
+              collection: MetalGlassBreak
+          - !type:SpawnEntitiesBehavior
+            spawn:
+              SheetSteel1:
+                min: 3
+                max: 5
 
 - type: entity
   parent: BaseMAWCSentryCapital
@@ -137,6 +171,28 @@
     whitelist:
       components:
       - HumanoidAppearance
+  - type: Destructible
+    thresholds:
+      - trigger:
+          !type:DamageTrigger
+          damage: 385 #Overflow or something
+        behaviors:
+          - !type:DoActsBehavior
+            acts: [ "Destruction" ]
+      - trigger:
+          !type:DamageTrigger
+          damage: 375
+        behaviors:
+          - !type:DoActsBehavior
+            acts: [ "Destruction" ]
+          - !type:PlaySoundBehavior
+            sound:
+              collection: MetalGlassBreak
+          - !type:SpawnEntitiesBehavior
+            spawn:
+              SheetSteel1:
+                min: 3
+                max: 5
 
 - type: entity
   parent: BaseMAWCSentry
@@ -148,10 +204,20 @@
     - MAWCTurret
     - MAWC
 
+- type: entity
+  parent: BaseMAWCSentryCapital
+  id: WeaponTurretMAWCCapital
+  suffix: MAWC
+  components:
+  - type: NpcFactionMember
+    factions:
+    - MAWCTurret
+    - MAWC
+
 - type: entity # folded turret
   id: WeaponTurretMAWCPacked
   name: Packed M-WC ST-247 Basophil
-  description: An automated defense turret manufactured under MAWC. Being stationary, it has much more room for cooling than an infantry gun, allowing it to defend any position almost indefinitely as long as it can carry charge. Fitted with a high caliber barrel and high cyclical rate of fire. Terrifying if well placed.
+  description: An automated defense turret manufactured under MAWC. Being stationary, it has much more room for cooling than an infantry gun, allowing it to defend any position almost indefinitely as long as it can carry charge. Fitted with a high caliber barrel and high cyclical rate of fire. WARNING! Unpacked turret will be hostile towards non-mawc who wasn't in close proximity (within 3 m) after unpacking!
   suffix: MAWC, Packed, Imprint
   parent:
   - BaseItem
@@ -176,7 +242,7 @@
   name: Packed Civilian M-WC ST-183 Beamer
   suffix: MAWC, Packed, Imprint
   description:
-   A disassembled and packed Civilian-model laser defense turret manufactured under MAWC. WARNING! Unpacked turret will be hostile towards anyone who wasn't in close proximity (within 3 m) after unpacking!
+   A disassembled and packed Civilian-model laser defense turret manufactured under MAWC. WARNING! Unpacked turret will be hostile towards non-mawc who wasn't in close proximity (within 3 m) after unpacking!
   parent:
   - WeaponTurretMAWCPacked
   components:

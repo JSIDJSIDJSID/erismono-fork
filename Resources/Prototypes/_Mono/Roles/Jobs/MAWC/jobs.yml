@@ -72,7 +72,7 @@
   weight: 10
   displayWeight: 20
   accessGroups: [GeneralAccess]
-  access: [MAWC, MAWCCarpenter]
+  access: [MAWC, MAWCCarpenter, MAWCInitiate]
   special:
   - !type:AddImplantSpecial
     implants: [ MawcTrackingImplant ]
@@ -117,7 +117,7 @@
   weight: 10
   displayWeight: 30
   accessGroups: [GeneralAccess]
-  access: [MAWC, MAWCAcolyte]
+  access: [MAWC, MAWCAcolyte, MAWCCarpenter, MAWCInitiate]
   special:
   - !type:AddImplantSpecial
     implants: [ MawcTrackingImplant ]
@@ -165,7 +165,7 @@
   weight: 10
   displayWeight: 40
   accessGroups: [GeneralAccess]
-  access: [MAWC, MAWCSeraph]
+  access: [MAWC, MAWCSeraph, MAWCAcolyte, MAWCCarpenter, MAWCInitiate]
   special:
   - !type:AddImplantSpecial
     implants: [ MawcTrackingImplant ]
@@ -212,6 +212,14 @@
 #  parent: MAWCGear
 #  equipment:
 #    belt: WeaponRevolverMAWC
+
+- type: startingGear
+  id: MAWCKoboldGear
+  equipment:
+    ears: ClothingHeadsetMawcLowAlt
+    jumpsuit: ClothingUniformJumpsuitJacketMonkey
+    id: MAWCInitiatePDAKobold
+    mask: ClothingMaskVisorMAWC
 
 - type: playTimeTracker
   id: JobMAWCInitiate
