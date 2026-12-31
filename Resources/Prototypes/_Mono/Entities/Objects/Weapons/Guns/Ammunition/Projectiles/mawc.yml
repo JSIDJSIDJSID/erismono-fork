@@ -201,3 +201,17 @@
         - Wall
       min: 3
       max: 7
+
+- type: entity
+  id: BulletMAWCMMG
+  name: mmg charge
+  parent: BaseBulletMawc
+  categories: [HideSpawnMenu]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 14
+        Heat: 10
+        Structural: 25
+    armorPenetration: 0.2

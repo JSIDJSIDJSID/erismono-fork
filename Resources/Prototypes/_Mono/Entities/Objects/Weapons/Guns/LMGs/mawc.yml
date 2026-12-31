@@ -1,0 +1,54 @@
+- type: entity
+  name: M-HW Type-EF20 "Typhoon" Machine Gun
+  parent: [BaseWeaponMAWC, BaseGunWieldable]
+  id: WeaponMMGMAWCTyphoon
+  description: A Medium MG designed with relatively lightweight construction and materials, the Typhoon carries a significantly larger heat capacity than other MAWC guns, but pays for it in choked out vents. The designated support gun of many corporate heavy weapons squads.
+  components:
+  - type: Gun
+    minAngle: 1 # forcewield
+    maxAngle: 12
+    angleIncrease: 1
+    angleDecay: 12
+    fireRate: 9
+    selectedMode: FullAuto
+    availableModes:
+    - SemiAuto
+    - FullAuto
+  - type: Appearance
+  - type: StaticPrice
+    price: 3000
+  - type: GunRequiresWield
+  - type: HeldSpeedModifier
+  - type: SpeedModifiedOnWield
+    walkModifier: 0.6
+    sprintModifier: 0.5
+  - type: WieldDelay
+    baseDelay: 1.2
+    modifiedDelay: 1.2
+    preventFiring: true
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Battery/fulcrum.rsi
+    state: base
+  - type: Item
+    size: Ginormous
+    sprite: _Mono/Objects/Weapons/Guns/Battery/fulcrum_inhands.rsi
+  - type: Clothing
+    sprite: _Mono/Objects/Weapons/Guns/Battery/fulcrum_inhands.rsi
+    quickEquip: false
+    slots:
+    - Back
+    - suitStorage
+  - type: HeatAmmoProvider
+    proto: BulletMAWCMMG
+    maxHeat: 120
+    heatPerShot: 1
+    heatDissipation: 40
+    coolingDelay: 2
+    spindownTime: 4
+    ventBoostFactor: 1 #Vent boosting lets you vent while firing, on this gun it will simply be only that and no boost
+    ventBoostDuration: 1
+    ventSound:
+      collection: MAWCReload
+  - type: ClothingSpeedModifier
+    sprintModifier: 0.95
+    walkModifier: 0.95
