@@ -40,8 +40,8 @@
   position: 3, -18
 
 - type: technology
-  id: MAWCWeaponsBasic
-  name: research-technology-mawc-weapons-basic
+  id: MAWCTechnologyBasic
+  name: research-technology-mawc-technology-basic
   entityIcon: SheetSteel
   discipline: MAWC
   tier: 2
@@ -63,7 +63,7 @@
   recipeUnlocks:
   - BorgModuleMAWCStandardCQC
   technologyPrerequisites:
-  - MAWCWeaponsBasic
+  - MAWCTechnologyBasic
   position: 8, -15
 
 - type: technology
@@ -76,7 +76,7 @@
   recipeUnlocks:
   - BorgModuleMAWCStandardAssault
   technologyPrerequisites:
-  - MAWCWeaponsBasic
+  - MAWCTechnologyBasic
   position: 8, -14
 
 - type: technology
@@ -89,7 +89,7 @@
   recipeUnlocks:
   - WeaponSubMachineGunMAWCFlankerMAWC
   technologyPrerequisites:
-  - MAWCWeaponsBasic
+  - MAWCTechnologyBasic
   position: 9, -15
 
 - type: technology
@@ -102,7 +102,7 @@
   recipeUnlocks:
   - WeaponShotgunMAWCIntruderMAWC
   technologyPrerequisites:
-  - MAWCWeaponsBasic
+  - MAWCTechnologyBasic
   position: 10, -15
 
 - type: technology
@@ -115,7 +115,7 @@
   recipeUnlocks:
   - WeaponRifleMAWCFulcrumMAWC
   technologyPrerequisites:
-  - MAWCWeaponsBasic
+  - MAWCTechnologyBasic
   position: 11, -15
 
 - type: technology
@@ -128,7 +128,7 @@
   recipeUnlocks:
   - WeaponMawcClawMAWC
   technologyPrerequisites:
-  - MAWCWeaponsBasic
+  - MAWCTechnologyBasic
   position: 12, -15
 
 - type: technology
@@ -196,12 +196,12 @@
   entityIcon: OrganMAWCNeuroglia
   discipline: MAWC
   tier: 2
-  cost: 10000
+  cost: 3000
   recipeUnlocks:
   - AutosurgeonMAWCNeuroglia
   technologyPrerequisites:
-  - UniversalMaterialResearchT2
-  position: 7, -14
+  - MAWCTechnologyBasic
+  position: 8, -17
 
 ### T3
 
@@ -260,15 +260,15 @@
   position: -6, -28
 
 - type: technology
-  id: MAWCWeaponsAdvanced
-  name: research-technology-mawc-weapons-advanced
+  id: MAWCTechnologyAdvanced
+  name: research-technology-mawc-technology-advanced
   entityIcon: SheetPlasteel
   discipline: MAWC
   tier: 3
   cost: 35000
   technologyPrerequisites:
   - UniversalMaterialResearchT3
-  - MAWCWeaponsBasic
+  - MAWCTechnologyBasic
   position: 13, -16
 
 - type: technology
@@ -281,7 +281,7 @@
   recipeUnlocks:
   - WeaponRifleMAWCStonehengeMAWC
   technologyPrerequisites:
-  - MAWCWeaponsAdvanced
+  - MAWCTechnologyAdvanced
   position: 15, -15
 
 - type: technology
@@ -294,7 +294,7 @@
   recipeUnlocks:
   - WeaponMMGMAWCTyphoonMAWC
   technologyPrerequisites:
-  - MAWCWeaponsAdvanced
+  - MAWCTechnologyAdvanced
   position: 16, -15
 
 - type: technology
@@ -307,7 +307,7 @@
   recipeUnlocks:
   - WeaponMawcTalonMAWC
   technologyPrerequisites:
-  - MAWCWeaponsAdvanced
+  - MAWCTechnologyAdvanced
   position: 17, -15
 
 - type: technology
@@ -320,5 +320,5 @@
   recipeUnlocks:
   - WeaponMawcReaperMAWC
   technologyPrerequisites:
-  - MAWCWeaponsAdvanced
+  - MAWCTechnologyAdvanced
   position: 18, -15
