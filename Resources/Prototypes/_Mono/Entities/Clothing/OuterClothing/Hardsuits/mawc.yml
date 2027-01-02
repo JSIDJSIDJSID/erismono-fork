@@ -1,13 +1,13 @@
 - type: entity
   parent: ClothingOuterHardsuitBase
-  id: ClothingOuterHardsuitMAWCWidowmaker
-  name: M-WC E-767 Widowmaker hardsuit
+  id: ClothingOuterHardsuitMAWCIronclad
+  name: M-WC E-767 Ironclad hardsuit
   description: A Corporate warfare suit designed with support in mind. Designed with a specialty shield generation and projection system, when paired with nearby compatible reciever suits it grows stronger than before. Fitted with a boatload of heavy sensors on the head too, for information, or just overcompensation. Tailored to the specifics of field officers for maximum battlefield control.
   components:
   - type: Sprite
-    sprite: _Mono/Clothing/OuterClothing/Hardsuits/widowmaker.rsi
+    sprite: _Mono/Clothing/OuterClothing/Hardsuits/ironclad.rsi
   - type: Clothing
-    sprite: _Mono/Clothing/OuterClothing/Hardsuits/widowmaker.rsi
+    sprite: _Mono/Clothing/OuterClothing/Hardsuits/ironclad.rsi
   - type: Armor
     modifiers:
       coefficients:
@@ -27,7 +27,7 @@
     blockUnequipWhenAttached: false
     replaceCurrentClothing: true
     clothingPrototypes:
-      head: ClothingHelmetHardsuitMAWCWidowmaker
+      head: ClothingHelmetHardsuitMAWCIronclad
       helmetcover: ClothingHeadHelmetCoverBlock
       helmetattachment: ClothingHeadHelmetAttachmentBlock
 
@@ -38,9 +38,9 @@
   description: The corporation's ideal corporate warfare suit. Packed with sensors and electronic doodads, this suit projects a protective shield around itself which grows in power with access to supply suits. Seemingly a modernization of the termite, and a serious step up in protection, developed following specific needs after an unlabeled planetary disaster to upgrade archaic models for frontline soldiers.
   components:
   - type: Sprite
-    sprite: _Mono/Clothing/OuterClothing/Hardsuits/weaver.rsi
+    sprite: _Mono/Clothing/OuterClothing/Hardsuits/pillbug.rsi
   - type: Clothing
-    sprite: _Mono/Clothing/OuterClothing/Hardsuits/weaver.rsi
+    sprite: _Mono/Clothing/OuterClothing/Hardsuits/pillbug.rsi
   - type: Armor
     modifiers:
       coefficients:
@@ -137,7 +137,7 @@
   parent: ClothingOuterHardsuitBase
   id: ClothingOuterHardsuitMAWCZero
   name: M-WC UC-S4 Zero hardsuit
-  description: A modified weaver design, the shield projection arms and the generator matrix have been removed to provide space for additional armor plating instead and standard equipment instead. While most of the fancy doodads are lost from the simplified conversion, the suit is comparatively far easier to produce than its shielded counterpart, and exists as a stopgap mainstay for MAWC forces across sectors.
+  description: A modified pillbug design, the shield projection arms and the generator matrix have been removed to provide space for additional armor plating instead and standard equipment instead. While most of the fancy doodads are lost from the simplified conversion, the suit is comparatively far easier to produce than its shielded counterpart, and exists as a stopgap mainstay for MAWC forces across sectors.
   components:
   - type: Sprite
     sprite: _Mono/Clothing/OuterClothing/Hardsuits/zero.rsi

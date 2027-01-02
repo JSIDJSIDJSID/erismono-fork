@@ -51,7 +51,7 @@
   parent: [ClothingMaskBase, ShowMedicalIcons]
   id: ClothingMaskVisorMAWCNight
   name: ME-164 Shinobi
-  description: A wide-view experimental night vision mask that provides excellent Gen-3 weaver vision at the cost of lacking IFF utilities. It comes with a life-form scanner instead and has a nifty hard-light weave seal that allows the user to operate the mask during CPR or consumption. While designed for medical oriented crewmen one wonders why the hardlight seal is a feature at all.
+  description: A wide-view experimental night vision mask that provides excellent Gen-3 pillbug vision at the cost of lacking IFF utilities. It comes with a life-form scanner instead and has a nifty hard-light weave seal that allows the user to operate the mask during CPR or consumption. While designed for medical oriented crewmen one wonders why the hardlight seal is a feature at all.
   components:
   - type: Sprite
     sprite: _Mono/Clothing/Mask/nvgvisor.rsi

@@ -30,6 +30,25 @@
         in-use-overlay:
           True: { visible: true }
           False: { visible: false }
+  - type: Pda
+    paiSlot:
+      priority: -3
+      whitelist:
+        components:
+        - PAI
+    penSlot:
+      startingItem: MAWCPen
+      priority: -1
+      whitelist:
+        tags:
+        - Write
+    idSlot:
+      name: access-id-card-component-default
+      ejectSound: /Audio/Machines/id_swipe.ogg
+      insertSound: /Audio/Machines/id_insert.ogg
+      whitelist:
+        components:
+        - IdCard
 
 - type: entity
   parent: BaseMAWCPDA

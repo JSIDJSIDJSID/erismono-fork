@@ -1,14 +1,14 @@
 - type: entity
   parent: [ClothingHeadHardsuitBase, ShowMedicalIcons, ShowSecurityIcons, MonoEnergyShieldClothing]
-  id: ClothingHelmetHardsuitMAWCWidowmaker
-  name: M-WC E-767 Widowmaker helmet
-  description: Its heavy, almost unwieldy, but damn does it have one hell of an EWAR kit. Comes with an onboard AI managing your shield! And all the other good sensors the Weaver had. No, the AI isnt chatty, Get a pAI instead.
+  id: ClothingHelmetHardsuitMAWCIronclad
+  name: M-WC E-767 Ironclad helmet
+  description: Its heavy, almost unwieldy, but damn does it have one hell of an EWAR kit. Comes with an onboard AI managing your shield! And all the other good sensors the Pillbug had. No, the AI isnt chatty, Get a pAI instead.
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
-    sprite: _Mono/Clothing/Head/Hardsuits/widowmaker.rsi
+    sprite: _Mono/Clothing/Head/Hardsuits/ironclad.rsi
   - type: Clothing
-    sprite: _Mono/Clothing/Head/Hardsuits/widowmaker.rsi
+    sprite: _Mono/Clothing/Head/Hardsuits/ironclad.rsi
   - type: Armor
     modifiers:
       coefficients:
@@ -62,9 +62,9 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
-    sprite: _Mono/Clothing/Head/Hardsuits/weaver.rsi
+    sprite: _Mono/Clothing/Head/Hardsuits/pillbug.rsi
   - type: Clothing
-    sprite: _Mono/Clothing/Head/Hardsuits/weaver.rsi
+    sprite: _Mono/Clothing/Head/Hardsuits/pillbug.rsi
   - type: Armor
     modifiers:
       coefficients:
@@ -165,7 +165,7 @@
   parent: [ClothingHeadHardsuitBase , ShowSecurityIcons]
   id: ClothingHelmetHardsuitMAWCZero
   name: M-WC UC-S4 Zero helmet
-  description: A stripped down version of the weaver helmet, only includes security icons as its medihud has been removed. Comes with an extremely outdated yet reliable pair of night vison goggles built inside.
+  description: A stripped down version of the pillbug helmet, only includes security icons as its medihud has been removed. Comes with an extremely outdated yet reliable pair of night vison goggles built inside.
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite

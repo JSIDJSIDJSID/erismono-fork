@@ -93,8 +93,8 @@
 
 - type: latheRecipe
   parent: MonoHardsuitT3RecipeMAWC
-  id: ClothingOuterHardsuitMAWCWidowmakerMAWC
-  result: ClothingOuterHardsuitMAWCWidowmaker
+  id: ClothingOuterHardsuitMAWCIroncladMAWC
+  result: ClothingOuterHardsuitMAWCIronclad
 
 ###Turret
 - type: latheRecipe

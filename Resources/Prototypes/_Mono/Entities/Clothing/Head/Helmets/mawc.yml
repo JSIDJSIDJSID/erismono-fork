@@ -2,7 +2,7 @@
   parent: ClothingHeadBase
   id: ClothingHeadShieldBorgMAWC
   name: M-WC 771 "Ironclad" Hardlight Matrix
-  description: A custom tailored modification of the weaver shield generator, tweaked for cyborg installation and usage. The module is heavy and hums softly, yet it easily slots into any MAWC chassis. Compatibility with non MAWC chassis may be possible, but results will be lackluster outside appropriate conditions.
+  description: A custom tailored modification of the pillbug shield generator, tweaked for cyborg installation and usage. The module is heavy and hums softly, yet it easily slots into any MAWC chassis. Compatibility with non MAWC chassis may be possible, but results will be lackluster outside appropriate conditions.
   components:
   - type: Item
     size: Ginormous

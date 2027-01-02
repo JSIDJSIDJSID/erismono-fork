@@ -1,0 +1,12 @@
+- type: entity
+  name: MAWC hardlight pen
+  parent: CyberPen
+  id: MAWCPen
+  description: A high-tech pen straight from MAWC's legal department, capable of refracting hardlight at impossible angles through its prismatic tip in order to write.
+  components:
+  - type: Sprite
+    sprite: _Goobstation/Objects/Misc/bureaucracy.rsi
+    state: pen_future #It fits the colors perfectly, bite me
+  - type: Item
+    sprite: _Goobstation/Objects/Misc/bureaucracy.rsi
+    heldPrefix: pen_future

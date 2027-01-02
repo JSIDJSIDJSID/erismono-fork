@@ -363,5 +363,5 @@
   id: SuitStorageWallmountMAWCPillbug
 
 - type: entity
-  parent: [ SuitStorageWallmount, SuitStorageMAWCWidowmaker ]
-  id: SuitStorageWallmountMAWCWidowmaker
+  parent: [ SuitStorageWallmount, SuitStorageMAWCIronclad ]
+  id: SuitStorageWallmountMAWCIronclad

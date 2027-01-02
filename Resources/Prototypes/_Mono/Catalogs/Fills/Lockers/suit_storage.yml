@@ -250,7 +250,7 @@
 
 #MAWC
 - type: entity
-  id: SuitStorageMAWCWidowmaker
+  id: SuitStorageMAWCIronclad
   parent: SuitStorageBase
   suffix: MAWC
   components:
@@ -258,7 +258,7 @@
     contents:
         - id: OxygenTankFilled
         - id: NitrogenTankFilled
-        - id: ClothingOuterHardsuitMAWCWidowmaker
+        - id: ClothingOuterHardsuitMAWCIronclad
         - id: ClothingMaskVisorMAWC
         - id: JetpackBlueFilled
         - id: ClothingShoesBootsMAWCFilled

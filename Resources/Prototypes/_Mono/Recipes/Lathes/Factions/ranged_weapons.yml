@@ -841,3 +841,21 @@
     Silver: 500
     MAWCScrap: 7500
     Iridite: 300 # 75 scrap
+
+- type: latheRecipe
+  parent: BaseWeaponRecipeLong
+  id: WeaponMMGMAWCTyphoonMAWC
+  result: WeaponMMGMAWCTyphoon
+  categories:
+  - Weapons
+  - Ballistic
+  materials:
+    Steel: 7000
+    Plasteel: 6000
+    Plastitanium: 750 # 187, but again, brass wrecks
+    Copper: 2000
+    Lithium: 2000
+    Gold: 500
+    Silver: 500
+    MAWCScrap: 7500
+    Iridite: 300 # 75 scrap

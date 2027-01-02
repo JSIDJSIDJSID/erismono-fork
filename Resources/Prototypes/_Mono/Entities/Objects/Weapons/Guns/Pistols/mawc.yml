@@ -52,6 +52,48 @@
 
 - type: entity
   parent: BaseWeaponMAWC
+  id: WeaponPistolMAWCGrowler
+  name: M-WC Type-18G "Growler" Machine pistol
+  description: A machine pistol designed as a PDW with several straight upgrades to the Game. An effective miniaturization of the Flanker platform, with less capacity but more firerate. Useful in a pinch.
+  components:
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Battery/growler.rsi
+    state: base
+  - type: Item
+    size: Small
+    sprite: _Mono/Objects/Weapons/Guns/Battery/growler_inhands.rsi
+  - type: Clothing
+    sprite: _Mono/Objects/Weapons/Guns/Battery/growler_inhands.rsi
+    quickEquip: false
+    slots:
+    - Belt
+    - suitStorage
+  - type: Gun
+    fireRate: 9
+    projectileSpeed: 55
+    minAngle: 8
+    maxAngle: 18
+    burstFireRate: 10
+    shotsPerBurst: 3
+    burstCooldown: 0.45
+    selectedMode: FullAuto
+    availableModes:
+    - SemiAuto
+    - Burst
+    - FullAuto
+    soundGunshot:
+      path: /Audio/_Mono/Weapons/Guns/SmallArms/Gunshots/ion_pulser_fire_01.ogg
+  - type: HeatAmmoProvider
+    proto: BulletMAWCFlanker
+    maxHeat: 20
+    heatDissipation: 10
+    coolingDelay: 0.1
+    spindownTime: 0
+    ventBoostFactor: 1.6
+    ventBoostDuration: 2
+
+- type: entity
+  parent: BaseWeaponMAWC
   id: WeaponRevolverMAWC
   name: M-WC "Heartpiercer" rail revolver
   description: A hybrid rail-coil revolver that accelerates hardlight slugs to several times the speed of sound in one trigger pull, designed with a custom made handle and the name of the Seraph written on the barrel. You're more suprised on how this thing is even ergonomic with that barrel length.

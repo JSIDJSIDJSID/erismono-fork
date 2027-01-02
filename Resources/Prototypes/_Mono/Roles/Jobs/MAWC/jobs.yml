@@ -217,9 +217,12 @@
   id: MAWCKoboldGear
   equipment:
     ears: ClothingHeadsetMawcLowAlt
-    jumpsuit: ClothingUniformJumpsuitJacketMonkey
+    jumpsuit: ClothingUniformMAWCMesh
     id: MAWCInitiatePDAKobold
     mask: ClothingMaskVisorMAWC
+    belt: ClothingBeltHolsterMAWC
+    back: ClothingBackpackSecurity
+    pocket1: WeaponPistolMAWCGame
 
 - type: playTimeTracker
   id: JobMAWCInitiate

@@ -136,3 +136,19 @@
     MAWCScrap: 10000
     Plastitanium: 200 # 50
     Iridite: 200 # 50
+
+- type: latheRecipe
+  parent: BaseWeaponRecipeLong
+  id: WeaponMawcReaperMAWC
+  categories:
+  - Energy
+  - Weapons
+  result: WeaponMawcReaper
+  materials:
+    Steel: 1500
+    Plasteel: 1800
+    Plastic: 500
+    Plasma: 800
+    MAWCScrap: 10000
+    Plastitanium: 200 # 50
+    Iridite: 200 # 50
